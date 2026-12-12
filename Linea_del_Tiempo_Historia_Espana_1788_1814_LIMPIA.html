@@ -1,0 +1,2113 @@
+<!DOCTYPE html>
+<html lang="es">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Historia de España (1788–1814) · Línea del Tiempo Interactiva</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Playfair Display / Cinzel para títulos históricos e Inter para lectura clara -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&amp;family=Inter:wght@300;400;500;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,500&amp;display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif'],
+            display: ['Cinzel', 'Georgia', 'serif'],
+          },
+          colors: {
+            parchment: {
+              50: '#FCFBF8',
+              100: '#F7F3EA',
+              200: '#EDE5D4',
+              300: '#DFD2B8',
+              400: '#C5B08B',
+              800: '#4A3F35',
+              900: '#2C241E',
+            },
+            crimson: {
+              700: '#8B1E24',
+              800: '#72161B',
+              900: '#580F13',
+            },
+            navy: {
+              800: '#1B365D',
+              900: '#10233F',
+            },
+            gold: {
+              500: '#C59B27',
+              600: '#A67F1A',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Estilos personalizados para desplazamiento suave y estética editorial */
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      background-color: #F7F3EA;
+      color: #2C241E;
+      background-image: radial-gradient(#DFD2B8 0.6px, transparent 0.6px);
+      background-size: 20px 20px;
+    }
+    /* Ocultar barra de desplazamiento en el carrusel horizontal pero permitir scroll */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    .timeline-line::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 24px;
+      width: 3px;
+      background: linear-gradient(to bottom, #8B1E24, #C59B27, #1B365D);
+      border-radius: 9999px;
+    }
+    @media (min-width: 768px) {
+      .timeline-line::before {
+        left: 50%;
+        transform: translateX(-50%);
+      }
+    }
+    .card-hover {
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 14px 28px -8px rgba(44, 36, 30, 0.14);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade {
+      animation: fadeIn 0.35s ease-out forwards;
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:Inter, system-ui, sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.bottom-5{bottom:1.25rem}.left-3\.5{left:0.875rem}.right-3{right:0.75rem}.right-5{right:1.25rem}.top-0{top:0px}.top-1\/2{top:50%}.z-40{z-index:40}.z-50{z-index:50}.z-10{z-index:10}.mx-auto{margin-left:auto;margin-right:auto}.my-6{margin-top:1.5rem;margin-bottom:1.5rem}.mb-3{margin-bottom:0.75rem}.mb-6{margin-bottom:1.5rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-12{margin-top:3rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-2\.5{margin-bottom:0.625rem}.mt-1\.5{margin-top:0.375rem}.line-clamp-2{overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-1\.5{height:0.375rem}.h-10{height:2.5rem}.h-2\.5{height:0.625rem}.h-4{height:1rem}.h-6{height:1.5rem}.h-full{height:100%}.h-2{height:0.5rem}.h-5{height:1.25rem}.min-h-screen{min-height:100vh}.w-10{width:2.5rem}.w-2\.5{width:0.625rem}.w-4{width:1rem}.w-6{width:1.5rem}.w-full{width:100%}.w-2{width:0.5rem}.w-44{width:11rem}.w-5{width:1.25rem}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-md{max-width:28rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.scale-\[1\.02\]{--tw-scale-x:1.02;--tw-scale-y:1.02;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.transform{transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite}.cursor-pointer{cursor:pointer}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-stretch{align-items:stretch}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-1{gap:0.25rem}.gap-6{gap:1.5rem}.gap-x-2{column-gap:0.5rem}.gap-y-0\.5{row-gap:0.125rem}.space-y-8 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(2rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(2rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.scroll-smooth{scroll-behavior:smooth}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-md{border-radius:0.375rem}.rounded-r-xl{border-top-right-radius:0.75rem;border-bottom-right-radius:0.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-4{border-width:4px}.border-b{border-bottom-width:1px}.border-b-2{border-bottom-width:2px}.border-t{border-top-width:1px}.border-l-4{border-left-width:4px}.border-crimson-700\/25{border-color:rgb(139 30 36 / 0.25)}.border-gold-500{--tw-border-opacity:1;border-color:rgb(197 155 39 / var(--tw-border-opacity, 1))}.border-gold-500\/50{border-color:rgb(197 155 39 / 0.5)}.border-gold-500\/70{border-color:rgb(197 155 39 / 0.7)}.border-gold-500\/80{border-color:rgb(197 155 39 / 0.8)}.border-parchment-200{--tw-border-opacity:1;border-color:rgb(237 229 212 / var(--tw-border-opacity, 1))}.border-parchment-300{--tw-border-opacity:1;border-color:rgb(223 210 184 / var(--tw-border-opacity, 1))}.border-parchment-400\/30{border-color:rgb(197 176 139 / 0.3)}.border-crimson-700{--tw-border-opacity:1;border-color:rgb(139 30 36 / var(--tw-border-opacity, 1))}.border-gold-500\/40{border-color:rgb(197 155 39 / 0.4)}.border-parchment-50{--tw-border-opacity:1;border-color:rgb(252 251 248 / var(--tw-border-opacity, 1))}.bg-crimson-700{--tw-bg-opacity:1;background-color:rgb(139 30 36 / var(--tw-bg-opacity, 1))}.bg-crimson-700\/10{background-color:rgb(139 30 36 / 0.1)}.bg-emerald-400{--tw-bg-opacity:1;background-color:rgb(52 211 153 / var(--tw-bg-opacity, 1))}.bg-navy-800{--tw-bg-opacity:1;background-color:rgb(27 54 93 / var(--tw-bg-opacity, 1))}.bg-navy-900{--tw-bg-opacity:1;background-color:rgb(16 35 63 / var(--tw-bg-opacity, 1))}.bg-navy-900\/95{background-color:rgb(16 35 63 / 0.95)}.bg-parchment-100{--tw-bg-opacity:1;background-color:rgb(247 243 234 / var(--tw-bg-opacity, 1))}.bg-parchment-200{--tw-bg-opacity:1;background-color:rgb(237 229 212 / var(--tw-bg-opacity, 1))}.bg-parchment-50{--tw-bg-opacity:1;background-color:rgb(252 251 248 / var(--tw-bg-opacity, 1))}.bg-parchment-50\/90{background-color:rgb(252 251 248 / 0.9)}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-amber-800{--tw-bg-opacity:1;background-color:rgb(146 64 14 / var(--tw-bg-opacity, 1))}.bg-crimson-700\/5{background-color:rgb(139 30 36 / 0.05)}.bg-gold-500{--tw-bg-opacity:1;background-color:rgb(197 155 39 / var(--tw-bg-opacity, 1))}.bg-parchment-300{--tw-bg-opacity:1;background-color:rgb(223 210 184 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-navy-900\/5{background-color:rgb(16 35 63 / 0.05)}.bg-parchment-200\/70{background-color:rgb(237 229 212 / 0.7)}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.bg-gradient-to-r{background-image:linear-gradient(to right, var(--tw-gradient-stops))}.from-crimson-700{--tw-gradient-from:#8B1E24 var(--tw-gradient-from-position);--tw-gradient-to:rgb(139 30 36 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-parchment-200\/80{--tw-gradient-from:rgb(237 229 212 / 0.8) var(--tw-gradient-from-position);--tw-gradient-to:rgb(237 229 212 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.from-navy-900{--tw-gradient-from:#10233F var(--tw-gradient-from-position);--tw-gradient-to:rgb(16 35 63 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.via-gold-500{--tw-gradient-to:rgb(197 155 39 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #C59B27 var(--tw-gradient-via-position), var(--tw-gradient-to)}.via-navy-800{--tw-gradient-to:rgb(27 54 93 / 0)  var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), #1B365D var(--tw-gradient-via-position), var(--tw-gradient-to)}.to-crimson-800{--tw-gradient-to:#72161B var(--tw-gradient-to-position)}.to-navy-800{--tw-gradient-to:#1B365D var(--tw-gradient-to-position)}.to-parchment-100\/40{--tw-gradient-to:rgb(247 243 234 / 0.4) var(--tw-gradient-to-position)}.to-navy-900{--tw-gradient-to:#10233F var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-10{padding:2.5rem}.p-2{padding:0.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-3\.5{padding:0.875rem}.p-5{padding:1.25rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.py-8{padding-top:2rem;padding-bottom:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.pb-3{padding-bottom:0.75rem}.pl-10{padding-left:2.5rem}.pr-9{padding-right:2.25rem}.pt-1{padding-top:0.25rem}.pt-3{padding-top:0.75rem}.pt-2{padding-top:0.5rem}.pt-4{padding-top:1rem}.pl-12{padding-left:3rem}.text-left{text-align:left}.text-center{text-align:center}.font-display{font-family:Cinzel, Georgia, serif}.font-serif{font-family:Playfair Display, Georgia, serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-\[11px\]{font-size:11px}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.italic{font-style:italic}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.tracking-wide{letter-spacing:0.025em}.text-crimson-800{--tw-text-opacity:1;color:rgb(114 22 27 / var(--tw-text-opacity, 1))}.text-gold-500{--tw-text-opacity:1;color:rgb(197 155 39 / var(--tw-text-opacity, 1))}.text-gold-600{--tw-text-opacity:1;color:rgb(166 127 26 / var(--tw-text-opacity, 1))}.text-navy-800{--tw-text-opacity:1;color:rgb(27 54 93 / var(--tw-text-opacity, 1))}.text-navy-900{--tw-text-opacity:1;color:rgb(16 35 63 / var(--tw-text-opacity, 1))}.text-parchment-100{--tw-text-opacity:1;color:rgb(247 243 234 / var(--tw-text-opacity, 1))}.text-parchment-200{--tw-text-opacity:1;color:rgb(237 229 212 / var(--tw-text-opacity, 1))}.text-parchment-300\/80{color:rgb(223 210 184 / 0.8)}.text-parchment-50{--tw-text-opacity:1;color:rgb(252 251 248 / var(--tw-text-opacity, 1))}.text-parchment-800{--tw-text-opacity:1;color:rgb(74 63 53 / var(--tw-text-opacity, 1))}.text-parchment-800\/50{color:rgb(74 63 53 / 0.5)}.text-parchment-800\/60{color:rgb(74 63 53 / 0.6)}.text-parchment-800\/70{color:rgb(74 63 53 / 0.7)}.text-parchment-900{--tw-text-opacity:1;color:rgb(44 36 30 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-crimson-700{--tw-text-opacity:1;color:rgb(139 30 36 / var(--tw-text-opacity, 1))}.text-parchment-800\/75{color:rgb(74 63 53 / 0.75)}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-parchment-800\/50::placeholder{color:rgb(74 63 53 / 0.5)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-inner{--tw-shadow:inset 0 2px 4px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:inset 0 2px 4px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.ring-2{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.ring-gold-500\/40{--tw-ring-color:rgb(197 155 39 / 0.4)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-crimson-700 *::selection{--tw-bg-opacity:1;background-color:rgb(139 30 36 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-crimson-700::selection{--tw-bg-opacity:1;background-color:rgb(139 30 36 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:bg-crimson-800:hover{--tw-bg-opacity:1;background-color:rgb(114 22 27 / var(--tw-bg-opacity, 1))}.hover\:bg-parchment-100:hover{--tw-bg-opacity:1;background-color:rgb(247 243 234 / var(--tw-bg-opacity, 1))}.hover\:bg-parchment-200:hover{--tw-bg-opacity:1;background-color:rgb(237 229 212 / var(--tw-bg-opacity, 1))}.hover\:bg-navy-800:hover{--tw-bg-opacity:1;background-color:rgb(27 54 93 / var(--tw-bg-opacity, 1))}.hover\:from-crimson-800:hover{--tw-gradient-from:#72161B var(--tw-gradient-from-position);--tw-gradient-to:rgb(114 22 27 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.hover\:to-crimson-900:hover{--tw-gradient-to:#580F13 var(--tw-gradient-to-position)}.hover\:text-crimson-700:hover{--tw-text-opacity:1;color:rgb(139 30 36 / var(--tw-text-opacity, 1))}.hover\:shadow-lg:hover{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.focus\:border-crimson-700:focus{--tw-border-opacity:1;border-color:rgb(139 30 36 / var(--tw-border-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-crimson-700\/40:focus{--tw-ring-color:rgb(139 30 36 / 0.4)}.disabled\:opacity-40:disabled{opacity:0.4}@media (min-width: 640px){.sm\:w-52{width:13rem}.sm\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:gap-3{gap:0.75rem}.sm\:p-5{padding:1.25rem}.sm\:p-8{padding:2rem}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-10{padding-top:2.5rem;padding-bottom:2.5rem}.sm\:py-8{padding-top:2rem;padding-bottom:2rem}.sm\:px-8{padding-left:2rem;padding-right:2rem}.sm\:py-6{padding-top:1.5rem;padding-bottom:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-4xl{font-size:2.25rem;line-height:2.5rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}}@media (min-width: 768px){.md\:left-1\/2{left:50%}.md\:order-2{order:2}.md\:mt-0{margin-top:0px}.md\:block{display:block}.md\:w-\[46\%\]{width:46%}.md\:-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.md\:flex-row{flex-direction:row}.md\:items-center{align-items:center}.md\:pl-0{padding-left:0px}.md\:text-right{text-align:right}}@media (min-width: 1024px){.lg\:flex-row{flex-direction:row}.lg\:items-center{align-items:center}.lg\:self-auto{align-self:auto}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-crimson-700 selection:text-white">
+
+  <!-- BARRA SUPERIOR ACADÉMICA Y BOTÓN DE DESCARGA -->
+  <header class="sticky top-0 z-40 bg-navy-900/95 backdrop-blur-md text-parchment-50 border-b-2 border-gold-500 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <!-- Emblema histórico SVG -->
+        <div class="w-10 h-10 rounded-xl bg-crimson-700 border border-gold-500/70 flex items-center justify-center shadow-inner shrink-0">
+          <svg class="w-6 h-6 text-gold-500" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25"></path>
+          </svg>
+        </div>
+        <div>
+          <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs font-medium tracking-wider uppercase text-gold-500">
+            <span>Historia de España</span>
+            <span>•</span>
+            <span>Curso 26-27</span>
+            <span>•</span>
+            <span class="text-parchment-200 font-semibold">Profesora: Marina Anet</span>
+          </div>
+          <h1 class="font-serif text-base sm:text-lg font-bold text-white leading-tight">
+            Crisis del Antiguo Régimen y Liberalismo (1788–1814)
+          </h1>
+        </div>
+      </div>
+
+      <!-- Acciones principales -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <button id="btn-toggle-quiz" onclick="toggleMainView()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-800 hover:bg-navy-700 text-parchment-100 border border-parchment-400/30 transition flex items-center gap-2 cursor-pointer">
+          <svg class="w-4 h-4 text-gold-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.879 7.519c1.171-1.025 3.071-1.025 4.242 0 1.172 1.025 1.172 2.687 0 3.712-.203.179-.43.326-.67.442-.745.361-1.45.999-1.45 1.827v.75M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9 5.25h.008v.008H12v-.008z"></path>
+          </svg>
+          <span id="label-toggle-quiz">Test de Repaso</span>
+        </button>
+
+        <button onclick="downloadStandaloneHTML()" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-crimson-700 to-crimson-800 hover:from-crimson-800 hover:to-crimson-900 text-white border border-gold-500/80 shadow-md hover:shadow-lg transition flex items-center gap-2 cursor-pointer">
+          <svg class="w-4 h-4 text-gold-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"></path>
+          </svg>
+          <span>Descargar HTML interactivo</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- NOTIFICACIÓN FLOTANTE (TOAST) -->
+  <div id="toast-box" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300">
+    <div class="bg-navy-900 text-white px-4 py-3 rounded-xl shadow-2xl border border-gold-500 flex items-center gap-3 text-sm">
+      <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+      <span id="toast-message">Archivo descargado correctamente.</span>
+    </div>
+  </div>
+
+  <!-- CABECERA EDITORIAL / PORTADA -->
+  <section class="bg-gradient-to-b from-parchment-200/80 to-parchment-100/40 border-b border-parchment-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="max-w-4xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-crimson-700/10 border border-crimson-700/25 text-crimson-800 text-xs font-semibold mb-3">
+          <span>Bloque Temático · Edad Contemporánea en España</span>
+        </div>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-navy-900 tracking-tight leading-snug">
+          De la Crisis del Antiguo Régimen a la Constitución de 1812
+        </h2>
+        <p class="mt-3 text-parchment-800 text-sm sm:text-base leading-relaxed">
+          Recorrido cronológico interactivo basado en los apuntes de clase: desde el despotismo ilustrado de Carlos III y las repercusiones de la Revolución Francesa bajo Carlos IV y Godoy, pasando por la Guerra de la Independencia (1808–1814), hasta la revolución liberal de las Cortes de Cádiz y el regreso de Fernando VII.
+        </p>
+
+        <!-- Estadísticas rápidas del periodo -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-6">
+          <div class="bg-parchment-50/90 border border-parchment-300 rounded-xl p-3 shadow-sm">
+            <div class="text-xs uppercase tracking-wider text-parchment-800/70 font-semibold">Arco Cronológico</div>
+            <div class="font-display text-lg sm:text-xl font-bold text-crimson-800 mt-0.5">1788 – 1814</div>
+          </div>
+          <div class="bg-parchment-50/90 border border-parchment-300 rounded-xl p-3 shadow-sm">
+            <div class="text-xs uppercase tracking-wider text-parchment-800/70 font-semibold">Hitos Clave</div>
+            <div class="font-display text-lg sm:text-xl font-bold text-navy-900 mt-0.5">13 Etapas</div>
+          </div>
+          <div class="bg-parchment-50/90 border border-parchment-300 rounded-xl p-3 shadow-sm">
+            <div class="text-xs uppercase tracking-wider text-parchment-800/70 font-semibold">Texto Fundamental</div>
+            <div class="font-display text-lg sm:text-xl font-bold text-gold-600 mt-0.5">19 Marzo 1812</div>
+          </div>
+          <div class="bg-parchment-50/90 border border-parchment-300 rounded-xl p-3 shadow-sm">
+            <div class="text-xs uppercase tracking-wider text-parchment-800/70 font-semibold">Protagonistas</div>
+            <div class="font-display text-lg sm:text-xl font-bold text-navy-900 mt-0.5">Carlos IV · Godoy · Goya</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO PRINCIPAL: LÍNEA DEL TIEMPO -->
+  <main id="timeline-section" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
+
+    <!-- PANEL DE CONTROLES: BÚSQUEDA, FILTROS Y MODO DE VISUALIZACIÓN -->
+    <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-4 sm:p-5 shadow-sm mb-6">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <!-- Buscador -->
+        <div class="relative flex-1 max-w-md">
+          <svg class="w-4 h-4 text-parchment-800/60 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"></path>
+          </svg>
+          <input type="text" id="search-input" placeholder="Buscar personaje, batalla o concepto (ej. Godoy, Bailén, Pepa, Jovellanos)..." class="w-full pl-10 pr-9 py-2.5 bg-white border border-parchment-300 rounded-xl text-sm text-parchment-900 placeholder-parchment-800/50 focus:outline-none focus:ring-2 focus:ring-crimson-700/40 focus:border-crimson-700 transition" __gcruniqueid="1">
+          <button id="clear-search" onclick="clearSearch()" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-parchment-800/50 hover:text-crimson-700 text-xs font-bold cursor-pointer">
+            ✕
+          </button>
+        </div>
+
+        <!-- Selector de Vista (Carrusel Horizontal vs Cronología Vertical) -->
+        <div class="flex items-center gap-2 self-start lg:self-auto bg-parchment-100 p-1 rounded-xl border border-parchment-300">
+          <button id="view-carousel-btn" onclick="setLayoutMode('carousel')" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 text-parchment-800 hover:bg-parchment-200 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5"></path>
+            </svg>
+            <span>Vista Interactiva (Carrusel)</span>
+          </button>
+          <button id="view-vertical-btn" onclick="setLayoutMode('vertical')" class="px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 bg-navy-900 text-white shadow-sm cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 6.75h12M8.25 12h12m-12 5.25h12M3.75 6.75h.007v.008H3.75V6.75zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zM3.75 12h.007v.008H3.75V12zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm-.375 5.25h.007v.008H3.75v-.008zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"></path>
+            </svg>
+            <span>Vista Completa Vertical</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Filtros por bloque temático -->
+      <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center gap-2" id="category-filters">
+        <button data-cat="all" class="filter-btn active px-3.5 py-1.5 rounded-full text-xs font-semibold bg-crimson-700 text-white shadow-sm transition cursor-pointer">
+          Todos los hitos (13)
+        </button>
+        <button data-cat="carlos4" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-parchment-100 hover:bg-parchment-200 text-parchment-900 border border-parchment-300 transition cursor-pointer">
+          1. Reinado de Carlos IV y Rev. Francesa
+        </button>
+        <button data-cat="guerra" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-parchment-100 hover:bg-parchment-200 text-parchment-900 border border-parchment-300 transition cursor-pointer">
+          2. Crisis de 1808 y Guerra de Independencia
+        </button>
+        <button data-cat="liberalismo" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-parchment-100 hover:bg-parchment-200 text-parchment-900 border border-parchment-300 transition cursor-pointer">
+          3. Inicios del Liberalismo y Cortes de Cádiz
+        </button>
+        <button data-cat="balance" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold bg-parchment-100 hover:bg-parchment-200 text-parchment-900 border border-parchment-300 transition cursor-pointer">
+          4. Desenlace y Balance (1812–1814)
+        </button>
+      </div>
+    </div>
+
+    <!-- ESTADO SIN RESULTADOS -->
+    <div id="empty-state" class="hidden bg-parchment-50 border border-parchment-300 rounded-2xl p-10 text-center my-6">
+      <p class="font-serif text-lg font-bold text-navy-900">No se encontraron acontecimientos con ese criterio</p>
+      <p class="text-sm text-parchment-800 mt-1">Prueba con otros términos como "Godoy", "Aranjuez", "Bailén", "Cádiz" o reinicia los filtros.</p>
+      <button onclick="resetAllFilters()" class="mt-4 px-4 py-2 rounded-xl bg-crimson-700 text-white text-xs font-semibold hover:bg-crimson-800 transition cursor-pointer">
+        Mostrar toda la línea del tiempo
+      </button>
+    </div>
+
+    <!-- MODO 1: CARRUSEL CRONOLÓGICO INTERACTIVO + FICHA DE DETALLE -->
+    <div id="carousel-mode-container" class="animate-fade hidden">
+      <!-- Regla cronológica superior con botones de navegación -->
+      <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-4 sm:p-5 shadow-sm mb-6">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-navy-800">Navegación Cronológica (Haz clic en cada fecha o usa las flechas)</span>
+          <div class="flex items-center gap-2">
+            <span id="carousel-counter" class="text-xs font-semibold text-parchment-800 bg-parchment-200 px-2.5 py-1 rounded-lg">1 / 13</span>
+            <button onclick="stepEvent(-1)" id="btn-prev-event" class="p-2 rounded-xl bg-white border border-parchment-300 hover:bg-parchment-100 text-navy-900 disabled:opacity-40 transition cursor-pointer" title="Anterior" disabled="">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path></svg>
+            </button>
+            <button onclick="stepEvent(1)" id="btn-next-event" class="p-2 rounded-xl bg-white border border-parchment-300 hover:bg-parchment-100 text-navy-900 disabled:opacity-40 transition cursor-pointer" title="Siguiente">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Pista horizontal de nodos -->
+        <div id="timeline-track" class="flex items-stretch gap-3 overflow-x-auto pb-3 pt-1 no-scrollbar scroll-smooth">
+          <button onclick="selectEvent(0)" id="track-node-0" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-navy-900 text-white border-gold-500 shadow-md ring-2 ring-gold-500/40 scale-[1.02]">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-gold-500">
+                Hasta 1788
+              </span>
+              <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Antecedentes: Carlos III
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(1)" id="track-node-1" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                1788
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Inicio reinado Carlos IV
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(2)" id="track-node-2" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                1789 – 1792
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Miedo a la Revolución
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(3)" id="track-node-3" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                1793 – 1795
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Guerra de Convención
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(4)" id="track-node-4" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                1796 – 1807
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Alianza y Trafalgar
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(5)" id="track-node-5" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                Marzo – Mayo 1808
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Crisis de 1808 y Bayona
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(6)" id="track-node-6" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                2 de Mayo de 1808
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Levantamiento de Madrid
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(7)" id="track-node-7" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                Mayo – Sept. 1808
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Juntas y Batalla de Bailén
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(8)" id="track-node-8" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                Julio de 1808
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Estatuto de Bayona
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(9)" id="track-node-9" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                Nov. 1808 – Ene. 1812
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Ofensiva y Guerrillas
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(10)" id="track-node-10" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                Sept. 1810 – 1812
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Cortes de Cádiz y «La Pepa»
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(11)" id="track-node-11" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                1812 – 1813
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Arapiles y Tratado de Valençay
+            </div>
+          </button>
+        
+          <button onclick="selectEvent(12)" id="track-node-12" class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300">
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider text-crimson-700">
+                1814 y Balance
+              </span>
+              <span class="w-2 h-2 rounded-full bg-parchment-300"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              Regreso de Fernando VII y Balance
+            </div>
+          </button>
+        </div>
+
+        <!-- Barra de progreso -->
+        <div class="w-full h-1.5 bg-parchment-200 rounded-full overflow-hidden mt-2">
+          <div id="timeline-progress-bar" class="h-full bg-gradient-to-r from-crimson-700 via-gold-500 to-navy-800 transition-all duration-300" style="width: 7.692308%;"></div>
+        </div>
+      </div>
+
+      <!-- FICHA DETALLADA DEL EVENTO SELECCIONADO -->
+      <article id="active-event-card" class="bg-parchment-50 border-2 border-parchment-300 rounded-2xl shadow-md overflow-hidden">
+        <div class="bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 text-white px-6 py-5 sm:px-8 sm:py-6 border-b-2 border-gold-500">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold tracking-wide bg-amber-800 text-white shadow-sm">
+              Antecedentes y Reinado de Carlos IV
+            </span>
+            <span class="font-display text-sm sm:text-base font-bold text-gold-500 bg-white/10 px-3.5 py-1 rounded-xl border border-gold-500/40">
+              📅 Hasta 1788
+            </span>
+          </div>
+          <h3 class="font-serif text-xl sm:text-3xl font-bold text-white leading-tight mt-2">
+            Antecedentes: El Despotismo Ilustrado de Carlos III
+          </h3>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-6 animate-fade">
+          <!-- Síntesis destacada -->
+          <div class="bg-parchment-100 border-l-4 border-crimson-700 p-4 rounded-r-xl">
+            <p class="text-parchment-900 font-medium text-sm sm:text-base leading-relaxed">
+              Carlos III encarna la tendencia europea del despotismo ilustrado: realizar reformas desde el poder siguiendo los principios de la Ilustración sin alterar las bases del Antiguo Régimen.
+            </p>
+          </div>
+
+          <!-- Desarrollo histórico según apuntes -->
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-3 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-crimson-700"></span>
+              Desarrollo histórico y claves del temario
+            </h4>
+            <ul class="space-y-3">
+              
+                <li class="flex items-start gap-3 text-sm sm:text-base text-parchment-900 leading-relaxed bg-white p-3.5 rounded-xl border border-parchment-200 shadow-2xs">
+                  <span class="text-crimson-700 font-bold mt-0.5">✦</span>
+                  <span>Conocido en la historia como «El Político» o «El mejor alcalde de Madrid» por sus profundas medidas urbanísticas y de modernización de la capital.</span>
+                </li>
+              
+                <li class="flex items-start gap-3 text-sm sm:text-base text-parchment-900 leading-relaxed bg-white p-3.5 rounded-xl border border-parchment-200 shadow-2xs">
+                  <span class="text-crimson-700 font-bold mt-0.5">✦</span>
+                  <span>Impulsó reformas clave en los ámbitos educativos, en el ejército, en la administración de justicia y medidas económicas (especialmente en la agricultura).</span>
+                </li>
+              
+                <li class="flex items-start gap-3 text-sm sm:text-base text-parchment-900 leading-relaxed bg-white p-3.5 rounded-xl border border-parchment-200 shadow-2xs">
+                  <span class="text-crimson-700 font-bold mt-0.5">✦</span>
+                  <span>A su fallecimiento en 1788 le sucede su hijo, Carlos IV, con quien se inicia la crisis definitiva del Antiguo Régimen y de la monarquía borbónica.</span>
+                </li>
+              
+            </ul>
+          </div>
+
+          
+
+          <!-- Protagonistas y Consecuencias en dos columnas -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+            <div class="bg-white border border-parchment-300 rounded-xl p-4">
+              <h5 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-2.5">Protagonistas y actores clave</h5>
+              <div class="flex flex-wrap gap-2">
+                
+                  <span class="px-3 py-1 rounded-lg bg-parchment-100 border border-parchment-300 text-parchment-900 text-xs font-semibold">
+                    Carlos III
+                  </span>
+                
+                  <span class="px-3 py-1 rounded-lg bg-parchment-100 border border-parchment-300 text-parchment-900 text-xs font-semibold">
+                    Ministros ilustrados
+                  </span>
+                
+              </div>
+            </div>
+
+            <div class="bg-crimson-700/5 border border-crimson-700/25 rounded-xl p-4">
+              <h5 class="text-xs font-bold uppercase tracking-wider text-crimson-800 mb-1.5">Trascendencia y consecuencias</h5>
+              <p class="text-xs sm:text-sm text-parchment-900 leading-relaxed">
+                Establece el precedente reformista que quedará frenado en 1789 por el temor al contagio revolucionario procedente de Francia.
+              </p>
+            </div>
+          </div>
+
+          <!-- Navegación inferior entre etapas -->
+          <div class="pt-4 border-t border-parchment-200 flex items-center justify-between">
+            <button onclick="stepEvent(-1)" disabled="" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-parchment-100 hover:bg-parchment-200 text-navy-900 border border-parchment-300 disabled:opacity-40 transition cursor-pointer">
+              ← Etapa anterior
+            </button>
+            <button onclick="stepEvent(1)" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 hover:bg-navy-800 text-white disabled:opacity-40 transition cursor-pointer">
+              Siguiente etapa →
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- MODO 2: LÍNEA DEL TIEMPO VERTICAL COMPLETA -->
+    <div id="vertical-mode-container" class="relative timeline-line py-4 space-y-8">
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:text-right">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    Hasta 1788
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Antecedentes y Reinado de Carlos IV
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Antecedentes: El Despotismo Ilustrado de Carlos III
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  Carlos III encarna la tendencia europea del despotismo ilustrado: realizar reformas desde el poder siguiendo los principios de la Ilustración sin alterar las bases del Antiguo Régimen.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Conocido en la historia como «El Político» o «El mejor alcalde de Madrid» por sus profundas medidas urbanísticas y de modernización de la capital.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Impulsó reformas clave en los ámbitos educativos, en el ejército, en la administración de justicia y medidas económicas (especialmente en la agricultura).</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>A su fallecimiento en 1788 le sucede su hijo, Carlos IV, con quien se inicia la crisis definitiva del Antiguo Régimen y de la monarquía borbónica.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Carlos III</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Ministros ilustrados</span>
+                  </div>
+                  <button onclick="openInCarousel(0)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] md:order-2"></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:order-2">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    1788
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Antecedentes y Reinado de Carlos IV
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Inicio del Reinado de Carlos IV y ascenso de Manuel Godoy
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  Carlos IV (1788–1808) intenta continuar la política reformista moderada y autoritaria, pero carece de la personalidad de su padre y muestra una actitud mucho menos activa.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Su reinado marca el inicio de la crisis del Antiguo Régimen, el agotamiento de la sociedad estamental y el declive de la monarquía absoluta.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Manuel Godoy, nombrado valido del rey (principal ejecutor de la política de la monarquía entre 1799 y 1808, tras ascender en 1792), concentra el poder efectivo.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Todo su reinado estará condicionado por el estallido y evolución de la Revolución Francesa en el país vecino.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Carlos IV</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Manuel Godoy</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">María Luisa de Parma</span>
+                  </div>
+                  <button onclick="openInCarousel(1)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] "></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:text-right">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    1789 – 1792
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Antecedentes y Reinado de Carlos IV
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Primera fase frente a la Revolución Francesa: Miedo a la revolución
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  Ante el temor a la difusión de las ideas revolucionarias, la Corona paraliza las reformas ilustradas y establece un cordón sanitario ideológico.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Ministerio del Conde de Floridablanca: pone fin a las políticas reformistas e inicia una defensa cerrada del Antiguo Régimen mediante la censura de publicaciones y el cierre de la frontera con Francia.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Sustitución por el Conde de Aranda: representante del bando aristocrático y más tradicional, apuesta por la neutralidad frente a la Francia revolucionaria.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>La radicalización en Francia (destronamiento de Luis XVI) provoca la caída de Aranda y el ascenso definitivo de Manuel Godoy.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Conde de Floridablanca</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Conde de Aranda</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Manuel Godoy</span>
+                  </div>
+                  <button onclick="openInCarousel(2)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] md:order-2"></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:order-2">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    1793 – 1795
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Antecedentes y Reinado de Carlos IV
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Segunda fase: Guerra de la Convención y Paz de Basilea
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  España entra en guerra contra la Francia revolucionaria tras la ejecución de Luis XVI, concluyendo con la Paz de Basilea y un giro hacia la alianza francesa.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Godoy, identificado con el pensamiento reformista, inicia los primeros procesos de desamortización eclesiástica para sanear la Hacienda; su llegada al poder supone la corrección de la prudencia de Aranda.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Guerra de la Convención (1793–1795): supuso una gran movilización popular frente al francés, antecedente de lo que sería la movilización de 1808, en defensa de la monarquía y la religión.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Paz de Basilea (1795): pone fin al conflicto. España entrega a Francia su parte de la isla de Santo Domingo (Haití) y entra en un claro proceso de satelización respecto a Francia.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Manuel Godoy</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Convención Nacional Francesa</span>
+                  </div>
+                  <button onclick="openInCarousel(3)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] "></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:text-right">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    1796 – 1807
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Antecedentes y Reinado de Carlos IV
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Tercera fase: Tratado de San Ildefonso, Trafalgar y Fontainebleau
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  La alianza militar con la Francia napoleónica arrastra a España a una guerra marítima ruinosa contra Gran Bretaña y abre las puertas a las tropas imperiales.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Tratado de San Ildefonso (1796): supedita la política beligerante española a Francia contra Gran Bretaña. El bloqueo marítimo británico paraliza el comercio y las comunicaciones con América.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Batalla de Trafalgar (1805): la armada hispanofrancesa es aniquilada por la flota británica, dejando a España sin capacidad naval para proteger su imperio ultramarino. Además, en el conflicto con Portugal se cede la Guayana portuguesa a Francia.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Tratado de Fontainebleau (1807): autoriza el paso de tropas napoleónicas por España bajo el pretexto de conquistar Portugal, procediendo a ocupar estratégicamente plazas españolas en 1808.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Napoleón Bonaparte</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Manuel Godoy</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Almirante Nelson / Armada hispanofrancesa</span>
+                  </div>
+                  <button onclick="openInCarousel(4)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] md:order-2"></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:order-2">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    Marzo – Mayo 1808
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Crisis de 1808 y Guerra de la Independencia
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  La Crisis de 1808: Motín de Aranjuez y Abdicaciones de Bayona
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  El descontento popular y nobiliario estalla en Aranjuez y desemboca en el secuestro político de la Corona por Napoleón en Bayona.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Motín de Aranjuez (marzo de 1808): instigado por los partidarios del príncipe heredero Fernando contra Godoy. Provoca la caída de Godoy, la abdicación de Carlos IV y el ascenso al trono de Fernando VII. En Madrid son asaltadas las casas de los simpatizantes de Godoy.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Fernando VII ratifica su amistad y alianza con las tropas napoleónicas que entraban en Madrid.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Abdicaciones de Bayona (mayo de 1808): Napoleón convence a Fernando VII para que devuelva la corona a Carlos IV, quien previamente la había cedido a Napoleón. Este entrega el trono de España a su hermano José Bonaparte (José I).</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Carlos IV</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Fernando VII</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Manuel Godoy</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Napoleón Bonaparte</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">José I Bonaparte</span>
+                  </div>
+                  <button onclick="openInCarousel(5)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] "></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:text-right">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    2 de Mayo de 1808
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Crisis de 1808 y Guerra de la Independencia
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  2 de mayo de 1808: Levantamiento de Madrid e inicio de la Guerra
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  El alzamiento popular en Madrid desencadena la Guerra de la Independencia (1808–1814), un conflicto de triple dimensión histórica.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>El levantamiento del pueblo de Madrid el 2 de mayo de 1808 adquiere categoría de epopeya nacional frente a la Francia napoleónica y los afrancesados, contando con la ayuda inglesa.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>1. Conflicto internacional: integrado en las guerras napoleónicas europeas (1792–1815, Congreso de Viena), con intervención decisiva del Reino Unido (abasteciendo a Cádiz).</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>2. Guerra civil: enfrenta a los «afrancesados» (élites ilustradas como Goya, Fernández de Moratín o Meléndez Valdés, partidarios del reformismo ilustrado francés) contra los «patriotas, insurrectos o sublevados» (ilustrados como Jovellanos junto a clérigos y nobleza tradicional).</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>3. Crisis política: el vacío de poder obliga a improvisar un poder alternativo en nombre del rey, dando origen a las Cortes de Cádiz.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Pueblo de Madrid</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Francisco de Goya</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Leandro Fernández de Moratín</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Jovellanos</span>
+                  </div>
+                  <button onclick="openInCarousel(6)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] md:order-2"></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:order-2">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    Mayo – Sept. 1808
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Crisis de 1808 y Guerra de la Independencia
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Fase inicial de la guerra: Las Juntas y la victoria de Bailén
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  Ante la pasividad de las autoridades oficiales, el pueblo asume la soberanía creando Juntas y logra en Bailén la primera derrota en campo abierto del ejército napoleónico.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Aparición espontánea de Juntas locales, provinciales y central: acto revolucionario porque asumen la soberanía y la representación del poder en nombre de Fernando VII.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Batalla de Bailén (19 de julio de 1808): las tropas españolas del General Castaños derrotan al ejército francés del general Dupont. José I huye de Madrid hacia Vitoria.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Junta Central Suprema Gubernativa del Reino (25 de septiembre de 1808 en Aranjuez): compuesta por 35 miembros elegidos por votación, presidida por el Conde de Floridablanca y con Jovellanos como figura más representativa. Coordina la guerra y convoca Cortes Generales.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">General Castaños</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">General Dupont</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Conde de Floridablanca</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Gaspar Melchor de Jovellanos</span>
+                  </div>
+                  <button onclick="openInCarousel(7)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] "></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:text-right">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    Julio de 1808
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Inicios del Liberalismo en España
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  El modelo político de José Bonaparte: El Estatuto de Bayona
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  José I intenta legitimar su reinado mediante una Carta Otorgada de corte reformista ilustrado que apenas pudo aplicarse debido a la guerra.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Aprobado en julio de 1808 por una asamblea de notables españoles convocada en Bayona. No es una Constitución soberana, sino una Carta Otorgada que establece un régimen autoritario con poder casi absoluto del rey.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Establecía Cortes estamentales (con los tres estamentos), confesionalidad católica única y algunos derechos individuales y libertades económicas.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Impulsó reformas en la línea del despotismo ilustrado borbónico: abolición de derechos señoriales y de la Inquisición, supresión de órdenes religiosas y Órdenes Militares, división del país en prefecturas, supresión de consejos y desamortización de bienes del clero y nobleza opositora.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">José I Bonaparte</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Asamblea de Notables de Bayona</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Afrancesados</span>
+                  </div>
+                  <button onclick="openInCarousel(8)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] md:order-2"></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:order-2">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    Nov. 1808 – Ene. 1812
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Crisis de 1808 y Guerra de la Independencia
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Ofensiva napoleónica, intervención inglesa y guerra de guerrillas
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  Napoleón reconquista casi toda la Península salvo Cádiz, pero se topa con la resistencia popular de la guerrilla y el ejército aliado de Wellington.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>El 4 de noviembre de 1808 llega Napoleón a España al frente de la Grande Armée y reconquista todo el territorio hasta enero de 1812, salvo ciudades protegidas como Cádiz.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Entrada definitiva de Inglaterra: envío de tropas británicas lideradas por el Duque de Wellington, que cosechan importantes victorias frente a los mariscales franceses.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Aparición de la guerrilla: única fuerza de resistencia eficaz en el mundo rural. Aprovecha el conocimiento del terreno y la complicidad popular, rehúye el enfrentamiento directo y responde al principio de acción-represión con extrema violencia.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Napoleón Bonaparte</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Duque de Wellington</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Guerrilleros españoles</span>
+                  </div>
+                  <button onclick="openInCarousel(9)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] "></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:text-right">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    Sept. 1810 – 1812
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Inicios del Liberalismo en España
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Las Cortes de Cádiz y la Constitución de 1812
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  Refugiadas en la Cádiz sitiada, las Cortes realizan una auténtica revolución política y aprueban la primera Constitución liberal de la historia de España.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Primera sesión en septiembre de 1810 con protagonismo de la clase media urbana y tres tendencias: Liberales (Agustín de Argüelles, partidarios de la soberanía nacional y cambios radicales), Jovellanistas (compromiso rey-nación, Cortes estamentales/bicamerales) y Absolutistas (defensores del Antiguo Régimen).</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Constitución de 19 de marzo de 1812 («La Pepa»): primera ley fundamental aprobada por un Parlamento en España. Establece: soberanía nacional, división de poderes (Cortes unicamerales y Rey), monarquía parlamentaria, derechos individuales (libertad, propiedad, igualdad jurídica y fiscal), confesionalidad católica y sufragio universal masculino indirecto.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Reformas sociales y económicas: supresión del régimen señorial (1811), nueva desamortización (1813), abolición de la Inquisición, aduanas internas y gremios.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Agustín de Argüelles</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Diputados liberales</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Jovellanistas</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Absolutistas</span>
+                  </div>
+                  <button onclick="openInCarousel(10)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] md:order-2"></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:order-2">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    1812 – 1813
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Desenlace y Balance de la Guerra
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Victoria anglo-española y firma del Tratado de Valençay
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  El debilitamiento francés por la campaña de Rusia permite la ofensiva final aliada y obliga a Napoleón a devolver la corona a Fernando VII.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Gran ofensiva aliada en 1812 aprovechando que Napoleón había retirado numerosos efectivos para la campaña de Rusia.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Batalla de los Arapiles (1812): victoria decisiva del ejército aliado anglo-español que invierte definitivamente el signo de la guerra y fuerza la retirada francesa.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Tratado de Valençay (diciembre de 1813): Napoleón reconoce a Fernando VII como rey de España y acuerda la retirada de las tropas francesas.</span>
+                    </li>
+                  
+                </ul>
+                
+                  <div class="mt-3 p-3 rounded-xl bg-navy-900/5 text-xs italic font-serif text-navy-900">
+                    «Aquella maldita guerra contra España fue la causa primera de las desgracias de Francia.» — Napoleón Bonaparte en sus memorias.
+                  </div>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Duque de Wellington</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Ejército aliado anglo-español</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Napoleón Bonaparte</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Fernando VII</span>
+                  </div>
+                  <button onclick="openInCarousel(11)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] "></div>
+          </div>
+        
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] md:text-right">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    1814 y Balance
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    Desenlace y Balance de la Guerra
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  Regreso de Fernando VII (1814) y Balance de la Guerra
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  La guerra deja un país devastado y empobrecido, acelera la emancipación americana y abre un siglo XIX marcado por el pulso entre absolutismo y liberalismo.
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Regreso de Fernando VII en 1814: abole la Constitución de 1812 y restaura el absolutismo (la Constitución volvería a estar vigente en 1820–1823 y 1836–1837). Durante el siglo XIX se alternarán fuerzas del Antiguo y Nuevo Orden hasta la Revolución de 1868.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Balance demográfico y material: gran mortandad, destrucciones de ciudades e infraestructuras y expoliaciones del patrimonio artístico por las tropas francesas.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Colapso económico e imperio americano: paralización de los recursos ultramarinos de América, bancarrota de la Hacienda pública e inicio de la independencia americana liderada por los criollos.</span>
+                    </li>
+                  
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>Transformación social: debilitamiento de la nobleza y el clero y fortalecimiento político y social de la burguesía.</span>
+                    </li>
+                  
+                </ul>
+                
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    <span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Fernando VII</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Burguesía liberal</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Criollos americanos</span><span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">Nobleza y Clero</span>
+                  </div>
+                  <button onclick="openInCarousel(12)" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] md:order-2"></div>
+          </div>
+        </div>
+
+  </main>
+
+  <!-- SECCIÓN SECUNDARIA: TEST INTERACTIVO DE REPASO -->
+  <section id="quiz-section" class="hidden flex-1 max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade">
+    <div class="bg-parchment-50 border-2 border-parchment-300 rounded-2xl shadow-lg overflow-hidden">
+      <div class="bg-navy-900 text-white px-6 py-5 border-b-2 border-gold-500 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <span class="text-xs uppercase tracking-widest text-gold-500 font-bold">Autoevaluación · Historia de España</span>
+          <h3 class="font-serif text-xl sm:text-2xl font-bold mt-0.5">Comprueba tus conocimientos (1788–1814)</h3>
+        </div>
+        <button onclick="toggleMainView()" class="px-3.5 py-2 rounded-xl bg-crimson-700 hover:bg-crimson-800 text-white text-xs font-semibold transition cursor-pointer">
+          ← Volver a la Línea del Tiempo
+        </button>
+      </div>
+
+      <div id="quiz-body" class="p-6 sm:p-8">
+        <!-- Contenido del test dinámico -->
+      </div>
+    </div>
+  </section>
+
+  <!-- PIE DE PÁGINA ACADÉMICO -->
+  <footer class="bg-navy-900 text-parchment-200 border-t border-gold-500/50 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div>
+        <p class="font-semibold text-white">Historia de España · Curso 26-27 · Profesora: Marina Anet</p>
+        <p class="text-parchment-300/80 mt-0.5">Recurso interactivo elaborado a partir del temario oficial: Crisis del Antiguo Régimen, Guerra de la Independencia e inicios del Liberalismo.</p>
+      </div>
+      <div class="flex items-center gap-2 text-gold-500 font-medium">
+        <span>1788 – 1814</span>
+        <span>•</span>
+        <span>Archivo autocontenido listo para uso sin conexión</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LÓGICA Y BASE DE DATOS HISTÓRICA -->
+  <script>
+    /**
+     * Base de datos rigurosa extraída íntegramente de los apuntes proporcionados
+     * ("Historia de España - Curso 26-27 - Profesora: Marina Anet").
+     */
+    const HISTORICAL_EVENTS = [
+      {
+        id: 1,
+        date: "Hasta 1788",
+        shortTitle: "Antecedentes: Carlos III",
+        title: "Antecedentes: El Despotismo Ilustrado de Carlos III",
+        category: "carlos4",
+        categoryLabel: "Antecedentes y Reinado de Carlos IV",
+        badgeColor: "bg-amber-800 text-white",
+        summary: "Carlos III encarna la tendencia europea del despotismo ilustrado: realizar reformas desde el poder siguiendo los principios de la Ilustración sin alterar las bases del Antiguo Régimen.",
+        details: [
+          "Conocido en la historia como «El Político» o «El mejor alcalde de Madrid» por sus profundas medidas urbanísticas y de modernización de la capital.",
+          "Impulsó reformas clave en los ámbitos educativos, en el ejército, en la administración de justicia y medidas económicas (especialmente en la agricultura).",
+          "A su fallecimiento en 1788 le sucede su hijo, Carlos IV, con quien se inicia la crisis definitiva del Antiguo Régimen y de la monarquía borbónica."
+        ],
+        protagonists: ["Carlos III", "Ministros ilustrados"],
+        consequences: "Establece el precedente reformista que quedará frenado en 1789 por el temor al contagio revolucionario procedente de Francia.",
+        quote: null
+      },
+      {
+        id: 2,
+        date: "1788",
+        shortTitle: "Inicio reinado Carlos IV",
+        title: "Inicio del Reinado de Carlos IV y ascenso de Manuel Godoy",
+        category: "carlos4",
+        categoryLabel: "Antecedentes y Reinado de Carlos IV",
+        badgeColor: "bg-amber-800 text-white",
+        summary: "Carlos IV (1788–1808) intenta continuar la política reformista moderada y autoritaria, pero carece de la personalidad de su padre y muestra una actitud mucho menos activa.",
+        details: [
+          "Su reinado marca el inicio de la crisis del Antiguo Régimen, el agotamiento de la sociedad estamental y el declive de la monarquía absoluta.",
+          "Manuel Godoy, nombrado valido del rey (principal ejecutor de la política de la monarquía entre 1799 y 1808, tras ascender en 1792), concentra el poder efectivo.",
+          "Todo su reinado estará condicionado por el estallido y evolución de la Revolución Francesa en el país vecino."
+        ],
+        protagonists: ["Carlos IV", "Manuel Godoy", "María Luisa de Parma"],
+        consequences: "Desprestigio progresivo de la Corona ante la nobleza tradicional y el pueblo llano por la concentración de poder en manos del valido Godoy.",
+        quote: null
+      },
+      {
+        id: 3,
+        date: "1789 – 1792",
+        shortTitle: "Miedo a la Revolución",
+        title: "Primera fase frente a la Revolución Francesa: Miedo a la revolución",
+        category: "carlos4",
+        categoryLabel: "Antecedentes y Reinado de Carlos IV",
+        badgeColor: "bg-amber-800 text-white",
+        summary: "Ante el temor a la difusión de las ideas revolucionarias, la Corona paraliza las reformas ilustradas y establece un cordón sanitario ideológico.",
+        details: [
+          "Ministerio del Conde de Floridablanca: pone fin a las políticas reformistas e inicia una defensa cerrada del Antiguo Régimen mediante la censura de publicaciones y el cierre de la frontera con Francia.",
+          "Sustitución por el Conde de Aranda: representante del bando aristocrático y más tradicional, apuesta por la neutralidad frente a la Francia revolucionaria.",
+          "La radicalización en Francia (destronamiento de Luis XVI) provoca la caída de Aranda y el ascenso definitivo de Manuel Godoy."
+        ],
+        protagonists: ["Conde de Floridablanca", "Conde de Aranda", "Manuel Godoy"],
+        consequences: "Ruptura del reformismo ilustrado en España y aislamiento cultural respecto a Europa.",
+        quote: null
+      },
+      {
+        id: 4,
+        date: "1793 – 1795",
+        shortTitle: "Guerra de Convención",
+        title: "Segunda fase: Guerra de la Convención y Paz de Basilea",
+        category: "carlos4",
+        categoryLabel: "Antecedentes y Reinado de Carlos IV",
+        badgeColor: "bg-amber-800 text-white",
+        summary: "España entra en guerra contra la Francia revolucionaria tras la ejecución de Luis XVI, concluyendo con la Paz de Basilea y un giro hacia la alianza francesa.",
+        details: [
+          "Godoy, identificado con el pensamiento reformista, inicia los primeros procesos de desamortización eclesiástica para sanear la Hacienda; su llegada al poder supone la corrección de la prudencia de Aranda.",
+          "Guerra de la Convención (1793–1795): supuso una gran movilización popular frente al francés, antecedente de lo que sería la movilización de 1808, en defensa de la monarquía y la religión.",
+          "Paz de Basilea (1795): pone fin al conflicto. España entrega a Francia su parte de la isla de Santo Domingo (Haití) y entra en un claro proceso de satelización respecto a Francia."
+        ],
+        protagonists: ["Manuel Godoy", "Convención Nacional Francesa"],
+        consequences: "Fin de la hostilidad con Francia y comienzo de la subordinación diplomática y militar española a los intereses franceses.",
+        quote: null
+      },
+      {
+        id: 5,
+        date: "1796 – 1807",
+        shortTitle: "Alianza y Trafalgar",
+        title: "Tercera fase: Tratado de San Ildefonso, Trafalgar y Fontainebleau",
+        category: "carlos4",
+        categoryLabel: "Antecedentes y Reinado de Carlos IV",
+        badgeColor: "bg-amber-800 text-white",
+        summary: "La alianza militar con la Francia napoleónica arrastra a España a una guerra marítima ruinosa contra Gran Bretaña y abre las puertas a las tropas imperiales.",
+        details: [
+          "Tratado de San Ildefonso (1796): supedita la política beligerante española a Francia contra Gran Bretaña. El bloqueo marítimo británico paraliza el comercio y las comunicaciones con América.",
+          "Batalla de Trafalgar (1805): la armada hispanofrancesa es aniquilada por la flota británica, dejando a España sin capacidad naval para proteger su imperio ultramarino. Además, en el conflicto con Portugal se cede la Guayana portuguesa a Francia.",
+          "Tratado de Fontainebleau (1807): autoriza el paso de tropas napoleónicas por España bajo el pretexto de conquistar Portugal, procediendo a ocupar estratégicamente plazas españolas en 1808."
+        ],
+        protagonists: ["Napoleón Bonaparte", "Manuel Godoy", "Almirante Nelson / Armada hispanofrancesa"],
+        consequences: "Ruina de la Marina española, colapso del comercio colonial y presencia de un ejército extranjero dentro del territorio nacional.",
+        quote: null
+      },
+      {
+        id: 6,
+        date: "Marzo – Mayo 1808",
+        shortTitle: "Crisis de 1808 y Bayona",
+        title: "La Crisis de 1808: Motín de Aranjuez y Abdicaciones de Bayona",
+        category: "guerra",
+        categoryLabel: "Crisis de 1808 y Guerra de la Independencia",
+        badgeColor: "bg-crimson-700 text-white",
+        summary: "El descontento popular y nobiliario estalla en Aranjuez y desemboca en el secuestro político de la Corona por Napoleón en Bayona.",
+        details: [
+          "Motín de Aranjuez (marzo de 1808): instigado por los partidarios del príncipe heredero Fernando contra Godoy. Provoca la caída de Godoy, la abdicación de Carlos IV y el ascenso al trono de Fernando VII. En Madrid son asaltadas las casas de los simpatizantes de Godoy.",
+          "Fernando VII ratifica su amistad y alianza con las tropas napoleónicas que entraban en Madrid.",
+          "Abdicaciones de Bayona (mayo de 1808): Napoleón convence a Fernando VII para que devuelva la corona a Carlos IV, quien previamente la había cedido a Napoleón. Este entrega el trono de España a su hermano José Bonaparte (José I)."
+        ],
+        protagonists: ["Carlos IV", "Fernando VII", "Manuel Godoy", "Napoleón Bonaparte", "José I Bonaparte"],
+        consequences: "Vacío de poder sin precedentes, descomposición total de la monarquía borbónica y rechazo frontal del pueblo español a una monarquía satélite.",
+        quote: null
+      },
+      {
+        id: 7,
+        date: "2 de Mayo de 1808",
+        shortTitle: "Levantamiento de Madrid",
+        title: "2 de mayo de 1808: Levantamiento de Madrid e inicio de la Guerra",
+        category: "guerra",
+        categoryLabel: "Crisis de 1808 y Guerra de la Independencia",
+        badgeColor: "bg-crimson-700 text-white",
+        summary: "El alzamiento popular en Madrid desencadena la Guerra de la Independencia (1808–1814), un conflicto de triple dimensión histórica.",
+        details: [
+          "El levantamiento del pueblo de Madrid el 2 de mayo de 1808 adquiere categoría de epopeya nacional frente a la Francia napoleónica y los afrancesados, contando con la ayuda inglesa.",
+          "1. Conflicto internacional: integrado en las guerras napoleónicas europeas (1792–1815, Congreso de Viena), con intervención decisiva del Reino Unido (abasteciendo a Cádiz).",
+          "2. Guerra civil: enfrenta a los «afrancesados» (élites ilustradas como Goya, Fernández de Moratín o Meléndez Valdés, partidarios del reformismo ilustrado francés) contra los «patriotas, insurrectos o sublevados» (ilustrados como Jovellanos junto a clérigos y nobleza tradicional).",
+          "3. Crisis política: el vacío de poder obliga a improvisar un poder alternativo en nombre del rey, dando origen a las Cortes de Cádiz."
+        ],
+        protagonists: ["Pueblo de Madrid", "Francisco de Goya", "Leandro Fernández de Moratín", "Jovellanos"],
+        consequences: "Generalización de la insurrección por toda la Península y ruptura definitiva con el gobierno intruso de José I.",
+        quote: null
+      },
+      {
+        id: 8,
+        date: "Mayo – Sept. 1808",
+        shortTitle: "Juntas y Batalla de Bailén",
+        title: "Fase inicial de la guerra: Las Juntas y la victoria de Bailén",
+        category: "guerra",
+        categoryLabel: "Crisis de 1808 y Guerra de la Independencia",
+        badgeColor: "bg-crimson-700 text-white",
+        summary: "Ante la pasividad de las autoridades oficiales, el pueblo asume la soberanía creando Juntas y logra en Bailén la primera derrota en campo abierto del ejército napoleónico.",
+        details: [
+          "Aparición espontánea de Juntas locales, provinciales y central: acto revolucionario porque asumen la soberanía y la representación del poder en nombre de Fernando VII.",
+          "Batalla de Bailén (19 de julio de 1808): las tropas españolas del General Castaños derrotan al ejército francés del general Dupont. José I huye de Madrid hacia Vitoria.",
+          "Junta Central Suprema Gubernativa del Reino (25 de septiembre de 1808 en Aranjuez): compuesta por 35 miembros elegidos por votación, presidida por el Conde de Floridablanca y con Jovellanos como figura más representativa. Coordina la guerra y convoca Cortes Generales."
+        ],
+        protagonists: ["General Castaños", "General Dupont", "Conde de Floridablanca", "Gaspar Melchor de Jovellanos"],
+        consequences: "Primera derrota en Europa de las tropas de Napoleón; obliga al propio Emperador a intervenir personalmente en España.",
+        quote: null
+      },
+      {
+        id: 9,
+        date: "Julio de 1808",
+        shortTitle: "Estatuto de Bayona",
+        title: "El modelo político de José Bonaparte: El Estatuto de Bayona",
+        category: "liberalismo",
+        categoryLabel: "Inicios del Liberalismo en España",
+        badgeColor: "bg-navy-800 text-white",
+        summary: "José I intenta legitimar su reinado mediante una Carta Otorgada de corte reformista ilustrado que apenas pudo aplicarse debido a la guerra.",
+        details: [
+          "Aprobado en julio de 1808 por una asamblea de notables españoles convocada en Bayona. No es una Constitución soberana, sino una Carta Otorgada que establece un régimen autoritario con poder casi absoluto del rey.",
+          "Establecía Cortes estamentales (con los tres estamentos), confesionalidad católica única y algunos derechos individuales y libertades económicas.",
+          "Impulsó reformas en la línea del despotismo ilustrado borbónico: abolición de derechos señoriales y de la Inquisición, supresión de órdenes religiosas y Órdenes Militares, división del país en prefecturas, supresión de consejos y desamortización de bienes del clero y nobleza opositora."
+        ],
+        protagonists: ["José I Bonaparte", "Asamblea de Notables de Bayona", "Afrancesados"],
+        consequences: "Reformas inaplicables en una España en guerra y abolidas por Fernando VII tras su regreso en 1814.",
+        quote: null
+      },
+      {
+        id: 10,
+        date: "Nov. 1808 – Ene. 1812",
+        shortTitle: "Ofensiva y Guerrillas",
+        title: "Ofensiva napoleónica, intervención inglesa y guerra de guerrillas",
+        category: "guerra",
+        categoryLabel: "Crisis de 1808 y Guerra de la Independencia",
+        badgeColor: "bg-crimson-700 text-white",
+        summary: "Napoleón reconquista casi toda la Península salvo Cádiz, pero se topa con la resistencia popular de la guerrilla y el ejército aliado de Wellington.",
+        details: [
+          "El 4 de noviembre de 1808 llega Napoleón a España al frente de la Grande Armée y reconquista todo el territorio hasta enero de 1812, salvo ciudades protegidas como Cádiz.",
+          "Entrada definitiva de Inglaterra: envío de tropas británicas lideradas por el Duque de Wellington, que cosechan importantes victorias frente a los mariscales franceses.",
+          "Aparición de la guerrilla: única fuerza de resistencia eficaz en el mundo rural. Aprovecha el conocimiento del terreno y la complicidad popular, rehúye el enfrentamiento directo y responde al principio de acción-represión con extrema violencia."
+        ],
+        protagonists: ["Napoleón Bonaparte", "Duque de Wellington", "Guerrilleros españoles"],
+        consequences: "Desgaste continuo y sangría humana y material para el ejército de ocupación francés.",
+        quote: null
+      },
+      {
+        id: 11,
+        date: "Sept. 1810 – 1812",
+        shortTitle: "Cortes de Cádiz y «La Pepa»",
+        title: "Las Cortes de Cádiz y la Constitución de 1812",
+        category: "liberalismo",
+        categoryLabel: "Inicios del Liberalismo en España",
+        badgeColor: "bg-navy-800 text-white",
+        summary: "Refugiadas en la Cádiz sitiada, las Cortes realizan una auténtica revolución política y aprueban la primera Constitución liberal de la historia de España.",
+        details: [
+          "Primera sesión en septiembre de 1810 con protagonismo de la clase media urbana y tres tendencias: Liberales (Agustín de Argüelles, partidarios de la soberanía nacional y cambios radicales), Jovellanistas (compromiso rey-nación, Cortes estamentales/bicamerales) y Absolutistas (defensores del Antiguo Régimen).",
+          "Constitución de 19 de marzo de 1812 («La Pepa»): primera ley fundamental aprobada por un Parlamento en España. Establece: soberanía nacional, división de poderes (Cortes unicamerales y Rey), monarquía parlamentaria, derechos individuales (libertad, propiedad, igualdad jurídica y fiscal), confesionalidad católica y sufragio universal masculino indirecto.",
+          "Reformas sociales y económicas: supresión del régimen señorial (1811), nueva desamortización (1813), abolición de la Inquisición, aduanas internas y gremios."
+        ],
+        protagonists: ["Agustín de Argüelles", "Diputados liberales", "Jovellanistas", "Absolutistas"],
+        consequences: "Acto revolucionario en sí mismo: liquida jurídicamente el Antiguo Régimen e inaugura el Nuevo Régimen liberal y centralista en España.",
+        quote: null
+      },
+      {
+        id: 12,
+        date: "1812 – 1813",
+        shortTitle: "Arapiles y Tratado de Valençay",
+        title: "Victoria anglo-española y firma del Tratado de Valençay",
+        category: "balance",
+        categoryLabel: "Desenlace y Balance de la Guerra",
+        badgeColor: "bg-emerald-800 text-white",
+        summary: "El debilitamiento francés por la campaña de Rusia permite la ofensiva final aliada y obliga a Napoleón a devolver la corona a Fernando VII.",
+        details: [
+          "Gran ofensiva aliada en 1812 aprovechando que Napoleón había retirado numerosos efectivos para la campaña de Rusia.",
+          "Batalla de los Arapiles (1812): victoria decisiva del ejército aliado anglo-español que invierte definitivamente el signo de la guerra y fuerza la retirada francesa.",
+          "Tratado de Valençay (diciembre de 1813): Napoleón reconoce a Fernando VII como rey de España y acuerda la retirada de las tropas francesas."
+        ],
+        protagonists: ["Duque de Wellington", "Ejército aliado anglo-español", "Napoleón Bonaparte", "Fernando VII"],
+        consequences: "Expulsión definitiva de las tropas napoleónicas y regreso del monarca borbónico a España.",
+        quote: "«Aquella maldita guerra contra España fue la causa primera de las desgracias de Francia.» — Napoleón Bonaparte en sus memorias."
+      },
+      {
+        id: 13,
+        date: "1814 y Balance",
+        shortTitle: "Regreso de Fernando VII y Balance",
+        title: "Regreso de Fernando VII (1814) y Balance de la Guerra",
+        category: "balance",
+        categoryLabel: "Desenlace y Balance de la Guerra",
+        badgeColor: "bg-emerald-800 text-white",
+        summary: "La guerra deja un país devastado y empobrecido, acelera la emancipación americana y abre un siglo XIX marcado por el pulso entre absolutismo y liberalismo.",
+        details: [
+          "Regreso de Fernando VII en 1814: abole la Constitución de 1812 y restaura el absolutismo (la Constitución volvería a estar vigente en 1820–1823 y 1836–1837). Durante el siglo XIX se alternarán fuerzas del Antiguo y Nuevo Orden hasta la Revolución de 1868.",
+          "Balance demográfico y material: gran mortandad, destrucciones de ciudades e infraestructuras y expoliaciones del patrimonio artístico por las tropas francesas.",
+          "Colapso económico e imperio americano: paralización de los recursos ultramarinos de América, bancarrota de la Hacienda pública e inicio de la independencia americana liderada por los criollos.",
+          "Transformación social: debilitamiento de la nobleza y el clero y fortalecimiento político y social de la burguesía."
+        ],
+        protagonists: ["Fernando VII", "Burguesía liberal", "Criollos americanos", "Nobleza y Clero"],
+        consequences: "Fin definitivo del Antiguo Régimen como sistema intacto, pérdida inminente del imperio continental americano y comienzo de la España contemporánea.",
+        quote: null
+      }
+    ];
+
+    /**
+     * Preguntas de repaso basadas en los apuntes de clase
+     */
+    const QUIZ_QUESTIONS = [
+      {
+        question: "¿Qué tratado firmado en 1796 supeditó la política exterior española a Francia contra Gran Bretaña y desembocó en el desastre de Trafalgar (1805)?",
+        options: ["La Paz de Basilea", "El Tratado de San Ildefonso", "El Tratado de Valençay", "El Estatuto de Bayona"],
+        correct: 1,
+        explanation: "El Tratado de San Ildefonso (1796) alió a España con Francia contra Gran Bretaña, provocando el bloqueo marítimo británico y la derrota de Trafalgar en 1805."
+      },
+      {
+        question: "¿Qué hecho histórico de marzo de 1808 provocó la caída de Godoy y la abdicación de Carlos IV en su hijo Fernando VII?",
+        options: ["El Levantamiento del 2 de mayo", "La Batalla de Bailén", "El Motín de Aranjuez", "Las Abdicaciones de Bayona"],
+        correct: 2,
+        explanation: "El Motín de Aranjuez (marzo de 1808), instigado por partidarios del príncipe Fernando contra Godoy, forzó la abdicación de Carlos IV en favor de Fernando VII."
+      },
+      {
+        question: "¿Cuál fue la primera derrota en campo abierto de las tropas napoleónicas en julio de 1808?",
+        options: ["La Batalla de los Arapiles", "La Batalla de Trafalgar", "La Batalla de Bailén", "La defensa de Cádiz"],
+        correct: 2,
+        explanation: "El 19 de julio de 1808, las tropas españolas del General Castaños derrotaron a las francesas del general Dupont en la Batalla de Bailén, obligando a José I a huir de Madrid."
+      },
+      {
+        question: "¿Qué tres grupos ideológicos estaban representados en las Cortes de Cádiz (1810–1812)?",
+        options: [
+          "Liberales, jovellanistas y absolutistas",
+          "Afrancesados, guerrilleros y carlistas",
+          "Moderados, progresistas y demócratas",
+          "Ilustrados, enciclopedistas y fisiócratas"
+        ],
+        correct: 0,
+        explanation: "En las Cortes de Cádiz coincidieron los liberales (liderados por Agustín de Argüelles), los jovellanistas (partidarios de una vía intermedia) y los absolutistas."
+      },
+      {
+        question: "¿Cuál de los siguientes principios NO corresponde a la Constitución de 1812 («La Pepa»)?",
+        options: [
+          "Soberanía nacional y división de poderes",
+          "Sufragio universal masculino indirecto",
+          "Libertad de culto y Estado aconfesional",
+          "Monarquía parlamentaria y cortes unicamerales"
+        ],
+        correct: 2,
+        explanation: "La Constitución de 1812 proclamó la confesionalidad católica como religión única y oficial del Estado, prohibiendo el ejercicio de cualquier otra."
+      },
+      {
+        question: "¿Mediante qué tratado firmado en diciembre de 1813 reconoció Napoleón a Fernando VII como rey de España?",
+        options: ["Tratado de Fontainebleau", "Paz de Basilea", "Tratado de Valençay", "Congreso de Viena"],
+        correct: 2,
+        explanation: "Tras la victoria aliada en los Arapiles, Napoleón firmó el Tratado de Valençay en 1813 reconociendo a Fernando VII como rey de España."
+      }
+    ];
+
+    // Estado global de la aplicación
+    let state = {
+      category: 'all',
+      searchQuery: '',
+      layoutMode: 'carousel', // 'carousel' | 'vertical'
+      activeIndex: 0,
+      isQuizOpen: false,
+      quizIndex: 0,
+      quizScore: 0,
+      quizAnswered: false
+    };
+
+    // Referencias DOM
+    const searchInput = document.getElementById('search-input');
+    const clearSearchBtn = document.getElementById('clear-search');
+    const filterButtons = document.querySelectorAll('.filter-btn');
+
+    // Filtrado de eventos
+    function getFilteredEvents() {
+      return HISTORICAL_EVENTS.filter(ev => {
+        const matchesCat = state.category === 'all' || ev.category === state.category;
+        if (!matchesCat) return false;
+        if (!state.searchQuery.trim()) return true;
+
+        const q = state.searchQuery.toLowerCase();
+        const searchableText = [
+          ev.date,
+          ev.title,
+          ev.shortTitle,
+          ev.summary,
+          ...ev.details,
+          ...ev.protagonists,
+          ev.consequences,
+          ev.quote || ''
+        ].join(' ').toLowerCase();
+
+        return searchableText.includes(q);
+      });
+    }
+
+    // Renderizado principal
+    function renderApp() {
+      const filtered = getFilteredEvents();
+      const emptyState = document.getElementById('empty-state');
+      const carouselContainer = document.getElementById('carousel-mode-container');
+      const verticalContainer = document.getElementById('vertical-mode-container');
+
+      if (filtered.length === 0) {
+        emptyState.classList.remove('hidden');
+        carouselContainer.classList.add('hidden');
+        verticalContainer.classList.add('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      if (state.activeIndex >= filtered.length) {
+        state.activeIndex = 0;
+      }
+
+      if (state.layoutMode === 'carousel') {
+        carouselContainer.classList.remove('hidden');
+        verticalContainer.classList.add('hidden');
+        renderCarousel(filtered);
+      } else {
+        carouselContainer.classList.add('hidden');
+        verticalContainer.classList.remove('hidden');
+        renderVerticalTimeline(filtered);
+      }
+    }
+
+    // Renderizar modo Carrusel Interactivo
+    function renderCarousel(events) {
+      const track = document.getElementById('timeline-track');
+      const activeCard = document.getElementById('active-event-card');
+      const counter = document.getElementById('carousel-counter');
+      const progressBar = document.getElementById('timeline-progress-bar');
+      const btnPrev = document.getElementById('btn-prev-event');
+      const btnNext = document.getElementById('btn-next-event');
+
+      counter.textContent = `${state.activeIndex + 1} / ${events.length}`;
+      const progressPct = ((state.activeIndex + 1) / events.length) * 100;
+      progressBar.style.width = `${progressPct}%`;
+
+      btnPrev.disabled = state.activeIndex === 0;
+      btnNext.disabled = state.activeIndex === events.length - 1;
+
+      // Renderizar nodos de la regla cronológica
+      track.innerHTML = events.map((ev, idx) => {
+        const isActive = idx === state.activeIndex;
+        return `
+          <button
+            onclick="selectEvent(${idx})"
+            id="track-node-${idx}"
+            class="shrink-0 w-44 sm:w-52 text-left p-3 rounded-xl border transition-all cursor-pointer flex flex-col justify-between ${
+              isActive
+                ? 'bg-navy-900 text-white border-gold-500 shadow-md ring-2 ring-gold-500/40 scale-[1.02]'
+                : 'bg-white hover:bg-parchment-100 text-parchment-900 border-parchment-300'
+            }"
+          >
+            <div class="flex items-center justify-between gap-1">
+              <span class="text-[11px] font-bold uppercase tracking-wider ${isActive ? 'text-gold-500' : 'text-crimson-700'}">
+                ${ev.date}
+              </span>
+              <span class="w-2 h-2 rounded-full ${isActive ? 'bg-gold-500' : 'bg-parchment-300'}"></span>
+            </div>
+            <div class="font-serif font-bold text-xs sm:text-sm mt-1.5 line-clamp-2 leading-snug">
+              ${ev.shortTitle}
+            </div>
+          </button>
+        `;
+      }).join('');
+
+      // Desplazar suavemente el nodo activo a la vista
+      setTimeout(() => {
+        const activeNode = document.getElementById(`track-node-${state.activeIndex}`);
+        if (activeNode) {
+          activeNode.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+      }, 30);
+
+      // Renderizar la ficha detallada del hito seleccionado
+      const current = events[state.activeIndex];
+      activeCard.innerHTML = `
+        <div class="bg-gradient-to-r from-navy-900 via-navy-800 to-navy-900 text-white px-6 py-5 sm:px-8 sm:py-6 border-b-2 border-gold-500">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold tracking-wide ${current.badgeColor} shadow-sm">
+              ${current.categoryLabel}
+            </span>
+            <span class="font-display text-sm sm:text-base font-bold text-gold-500 bg-white/10 px-3.5 py-1 rounded-xl border border-gold-500/40">
+              📅 ${current.date}
+            </span>
+          </div>
+          <h3 class="font-serif text-xl sm:text-3xl font-bold text-white leading-tight mt-2">
+            ${current.title}
+          </h3>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-6 animate-fade">
+          <!-- Síntesis destacada -->
+          <div class="bg-parchment-100 border-l-4 border-crimson-700 p-4 rounded-r-xl">
+            <p class="text-parchment-900 font-medium text-sm sm:text-base leading-relaxed">
+              ${current.summary}
+            </p>
+          </div>
+
+          <!-- Desarrollo histórico según apuntes -->
+          <div>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-3 flex items-center gap-2">
+              <span class="w-2 h-2 rounded-full bg-crimson-700"></span>
+              Desarrollo histórico y claves del temario
+            </h4>
+            <ul class="space-y-3">
+              ${current.details.map(item => `
+                <li class="flex items-start gap-3 text-sm sm:text-base text-parchment-900 leading-relaxed bg-white p-3.5 rounded-xl border border-parchment-200 shadow-2xs">
+                  <span class="text-crimson-700 font-bold mt-0.5">✦</span>
+                  <span>${item}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+
+          ${current.quote ? `
+            <blockquote class="bg-navy-900/5 border border-navy-800/20 rounded-xl p-4 italic font-serif text-navy-900 text-sm sm:text-base">
+              ${current.quote}
+            </blockquote>
+          ` : ''}
+
+          <!-- Protagonistas y Consecuencias en dos columnas -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+            <div class="bg-white border border-parchment-300 rounded-xl p-4">
+              <h5 class="text-xs font-bold uppercase tracking-wider text-navy-800 mb-2.5">Protagonistas y actores clave</h5>
+              <div class="flex flex-wrap gap-2">
+                ${current.protagonists.map(p => `
+                  <span class="px-3 py-1 rounded-lg bg-parchment-100 border border-parchment-300 text-parchment-900 text-xs font-semibold">
+                    ${p}
+                  </span>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="bg-crimson-700/5 border border-crimson-700/25 rounded-xl p-4">
+              <h5 class="text-xs font-bold uppercase tracking-wider text-crimson-800 mb-1.5">Trascendencia y consecuencias</h5>
+              <p class="text-xs sm:text-sm text-parchment-900 leading-relaxed">
+                ${current.consequences}
+              </p>
+            </div>
+          </div>
+
+          <!-- Navegación inferior entre etapas -->
+          <div class="pt-4 border-t border-parchment-200 flex items-center justify-between">
+            <button
+              onclick="stepEvent(-1)"
+              ${state.activeIndex === 0 ? 'disabled' : ''}
+              class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-parchment-100 hover:bg-parchment-200 text-navy-900 border border-parchment-300 disabled:opacity-40 transition cursor-pointer"
+            >
+              ← Etapa anterior
+            </button>
+            <button
+              onclick="stepEvent(1)"
+              ${state.activeIndex === events.length - 1 ? 'disabled' : ''}
+              class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-navy-900 hover:bg-navy-800 text-white disabled:opacity-40 transition cursor-pointer"
+            >
+              Siguiente etapa →
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    // Renderizar modo Línea del Tiempo Vertical Completa
+    function renderVerticalTimeline(events) {
+      const container = document.getElementById('vertical-mode-container');
+      container.innerHTML = events.map((ev, idx) => {
+        const isLeft = idx % 2 === 0;
+        return `
+          <div class="relative flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pl-12 md:pl-0 animate-fade">
+            <!-- Marcador central en la línea -->
+            <div class="absolute left-3.5 md:left-1/2 md:-translate-x-1/2 w-5 h-5 rounded-full bg-crimson-700 border-4 border-parchment-50 shadow-md z-10 mt-1.5 md:mt-0"></div>
+
+            <!-- Espaciador izquierdo o tarjeta izquierda -->
+            <div class="w-full md:w-[46%] ${isLeft ? 'md:text-right' : 'md:order-2'}">
+              <div class="bg-parchment-50 border border-parchment-300 rounded-2xl p-5 sm:p-6 shadow-sm card-hover text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-crimson-700 bg-crimson-700/10 px-2.5 py-1 rounded-lg">
+                    ${ev.date}
+                  </span>
+                  <span class="text-[11px] font-semibold text-parchment-800/75">
+                    ${ev.categoryLabel}
+                  </span>
+                </div>
+                <h3 class="font-serif text-lg sm:text-xl font-bold text-navy-900 mb-2">
+                  ${ev.title}
+                </h3>
+                <p class="text-xs sm:text-sm text-parchment-800 font-medium mb-3 leading-relaxed">
+                  ${ev.summary}
+                </p>
+                <ul class="space-y-2 text-xs sm:text-sm text-parchment-900 border-t border-parchment-200 pt-3">
+                  ${ev.details.map(d => `
+                    <li class="flex items-start gap-2">
+                      <span class="text-gold-600 font-bold">•</span>
+                      <span>${d}</span>
+                    </li>
+                  `).join('')}
+                </ul>
+                ${ev.quote ? `
+                  <div class="mt-3 p-3 rounded-xl bg-navy-900/5 text-xs italic font-serif text-navy-900">
+                    ${ev.quote}
+                  </div>
+                ` : ''}
+                <div class="mt-4 pt-3 border-t border-parchment-200 flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex flex-wrap gap-1.5">
+                    ${ev.protagonists.map(p => `<span class="px-2 py-0.5 rounded-md bg-parchment-200/70 text-[11px] font-semibold text-parchment-900">${p}</span>`).join('')}
+                  </div>
+                  <button onclick="openInCarousel(${idx})" class="text-xs font-bold text-navy-800 hover:text-crimson-700 underline cursor-pointer">
+                    Ver ficha ampliada →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Espaciador opuesto en escritorio -->
+            <div class="hidden md:block md:w-[46%] ${isLeft ? 'md:order-2' : ''}"></div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Acciones de navegación
+    function selectEvent(index) {
+      state.activeIndex = index;
+      renderApp();
+    }
+
+    function stepEvent(delta) {
+      const filtered = getFilteredEvents();
+      const next = state.activeIndex + delta;
+      if (next >= 0 && next < filtered.length) {
+        state.activeIndex = next;
+        renderApp();
+      }
+    }
+
+    function openInCarousel(index) {
+      state.activeIndex = index;
+      setLayoutMode('carousel');
+      window.scrollTo({ top: 180, behavior: 'smooth' });
+    }
+
+    function setLayoutMode(mode) {
+      state.layoutMode = mode;
+      const btnCar = document.getElementById('view-carousel-btn');
+      const btnVer = document.getElementById('view-vertical-btn');
+
+      if (mode === 'carousel') {
+        btnCar.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 bg-navy-900 text-white shadow-sm cursor-pointer';
+        btnVer.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 text-parchment-800 hover:bg-parchment-200 cursor-pointer';
+      } else {
+        btnVer.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 bg-navy-900 text-white shadow-sm cursor-pointer';
+        btnCar.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold transition flex items-center gap-1.5 text-parchment-800 hover:bg-parchment-200 cursor-pointer';
+      }
+      renderApp();
+    }
+
+    // Gestión de filtros por categoría
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => {
+          b.classList.remove('bg-crimson-700', 'text-white', 'shadow-sm');
+          b.classList.add('bg-parchment-100', 'text-parchment-900', 'border', 'border-parchment-300');
+        });
+        btn.classList.remove('bg-parchment-100', 'text-parchment-900', 'border', 'border-parchment-300');
+        btn.classList.add('bg-crimson-700', 'text-white', 'shadow-sm');
+
+        state.category = btn.getAttribute('data-cat');
+        state.activeIndex = 0;
+        renderApp();
+      });
+    });
+
+    // Gestión de búsqueda en tiempo real
+    searchInput.addEventListener('input', (e) => {
+      state.searchQuery = e.target.value;
+      state.activeIndex = 0;
+      if (state.searchQuery.trim().length > 0) {
+        clearSearchBtn.classList.remove('hidden');
+      } else {
+        clearSearchBtn.classList.add('hidden');
+      }
+      renderApp();
+    });
+
+    function clearSearch() {
+      searchInput.value = '';
+      state.searchQuery = '';
+      clearSearchBtn.classList.add('hidden');
+      state.activeIndex = 0;
+      renderApp();
+    }
+
+    function resetAllFilters() {
+      clearSearch();
+      filterButtons[0].click();
+    }
+
+    // Navegación con teclado (flechas izquierda/derecha)
+    document.addEventListener('keydown', (e) => {
+      if (document.activeElement === searchInput || state.isQuizOpen) return;
+      if (state.layoutMode === 'carousel') {
+        if (e.key === 'ArrowRight') stepEvent(1);
+        if (e.key === 'ArrowLeft') stepEvent(-1);
+      }
+    });
+
+    // Alternar entre Línea del Tiempo y Test de Repaso
+    function toggleMainView() {
+      state.isQuizOpen = !state.isQuizOpen;
+      const timelineSec = document.getElementById('timeline-section');
+      const quizSec = document.getElementById('quiz-section');
+      const label = document.getElementById('label-toggle-quiz');
+
+      if (state.isQuizOpen) {
+        timelineSec.classList.add('hidden');
+        quizSec.classList.remove('hidden');
+        label.textContent = 'Ver Línea del Tiempo';
+        renderQuiz();
+      } else {
+        quizSec.classList.add('hidden');
+        timelineSec.classList.remove('hidden');
+        label.textContent = 'Test de Repaso';
+      }
+    }
+
+    // Renderizar Test Interactivo
+    function renderQuiz() {
+      const container = document.getElementById('quiz-body');
+      if (state.quizIndex >= QUIZ_QUESTIONS.length) {
+        container.innerHTML = `
+          <div class="text-center py-6 space-y-4">
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-gold-500/20 text-gold-600 font-display text-2xl font-bold border-2 border-gold-500">
+              ${state.quizScore}/${QUIZ_QUESTIONS.length}
+            </div>
+            <h4 class="font-serif text-2xl font-bold text-navy-900">¡Test de repaso completado!</h4>
+            <p class="text-sm text-parchment-800 max-w-md mx-auto">
+              Has acertado <strong>${state.quizScore}</strong> de <strong>${QUIZ_QUESTIONS.length}</strong> preguntas clave sobre la Crisis del Antiguo Régimen y los inicios del Liberalismo en España.
+            </p>
+            <div class="pt-4 flex justify-center gap-3">
+              <button onclick="restartQuiz()" class="px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-semibold transition cursor-pointer">
+                Repetir el test
+              </button>
+              <button onclick="toggleMainView()" class="px-5 py-2.5 rounded-xl bg-crimson-700 hover:bg-crimson-800 text-white text-xs sm:text-sm font-semibold transition cursor-pointer">
+                Volver a la Línea del Tiempo
+              </button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const q = QUIZ_QUESTIONS[state.quizIndex];
+      container.innerHTML = `
+        <div class="space-y-5">
+          <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-parchment-800">
+            <span>Pregunta ${state.quizIndex + 1} de ${QUIZ_QUESTIONS.length}</span>
+            <span class="text-crimson-700">Aciertos: ${state.quizScore}</span>
+          </div>
+
+          <h4 class="font-serif text-lg sm:text-xl font-bold text-navy-900 leading-snug">
+            ${q.question}
+          </h4>
+
+          <div class="space-y-2.5" id="quiz-options">
+            ${q.options.map((opt, i) => `
+              <button
+                onclick="answerQuiz(${i})"
+                class="quiz-opt-btn w-full text-left p-4 rounded-xl border border-parchment-300 bg-white hover:bg-parchment-100 text-sm font-medium text-parchment-900 transition flex items-center gap-3 cursor-pointer"
+              >
+                <span class="w-7 h-7 rounded-lg bg-parchment-200 text-navy-900 font-bold text-xs flex items-center justify-center shrink-0">
+                  ${String.fromCharCode(65 + i)}
+                </span>
+                <span>${opt}</span>
+              </button>
+            `).join('')}
+          </div>
+
+          <div id="quiz-feedback" class="hidden p-4 rounded-xl text-sm leading-relaxed"></div>
+
+          <div class="flex justify-end pt-2">
+            <button id="btn-next-quiz" onclick="nextQuizQuestion()" class="hidden px-5 py-2.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white text-xs sm:text-sm font-semibold transition cursor-pointer">
+              Siguiente pregunta →
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function answerQuiz(selectedIdx) {
+      if (state.quizAnswered) return;
+      state.quizAnswered = true;
+
+      const q = QUIZ_QUESTIONS[state.quizIndex];
+      const buttons = document.querySelectorAll('.quiz-opt-btn');
+      const feedback = document.getElementById('quiz-feedback');
+      const nextBtn = document.getElementById('btn-next-quiz');
+
+      buttons.forEach((btn, idx) => {
+        btn.disabled = true;
+        btn.classList.remove('hover:bg-parchment-100');
+        if (idx === q.correct) {
+          btn.classList.remove('bg-white', 'border-parchment-300');
+          btn.classList.add('bg-emerald-50', 'border-emerald-600', 'text-emerald-900', 'font-semibold');
+        } else if (idx === selectedIdx && idx !== q.correct) {
+          btn.classList.remove('bg-white', 'border-parchment-300');
+          btn.classList.add('bg-red-50', 'border-red-600', 'text-red-900');
+        }
+      });
+
+      if (selectedIdx === q.correct) {
+        state.quizScore++;
+        feedback.className = 'p-4 rounded-xl text-sm leading-relaxed bg-emerald-50 border border-emerald-300 text-emerald-950';
+        feedback.innerHTML = `<strong>¡Correcto!</strong> ${q.explanation}`;
+      } else {
+        feedback.className = 'p-4 rounded-xl text-sm leading-relaxed bg-amber-50 border border-amber-300 text-amber-950';
+        feedback.innerHTML = `<strong>Respuesta revisada:</strong> ${q.explanation}`;
+      }
+
+      feedback.classList.remove('hidden');
+      nextBtn.classList.remove('hidden');
+    }
+
+    function nextQuizQuestion() {
+      state.quizIndex++;
+      state.quizAnswered = false;
+      renderQuiz();
+    }
+
+    function restartQuiz() {
+      state.quizIndex = 0;
+      state.quizScore = 0;
+      state.quizAnswered = false;
+      renderQuiz();
+    }
+
+    // Mostrar notificación visual
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      const text = document.getElementById('toast-message');
+      text.textContent = msg;
+      box.classList.remove('hidden');
+      setTimeout(() => {
+        box.classList.add('hidden');
+      }, 4000);
+    }
+
+    /**
+     * Descarga el documento HTML completo y autocontenido para que la profesora
+     * pueda abrirlo con doble clic en cualquier navegador.
+     */
+    function downloadStandaloneHTML() {
+      try {
+        const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+        const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url;
+        link.download = 'Linea_del_Tiempo_Historia_Espana_1788_1814_Marina_Anet.html';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        showToast('¡Línea del tiempo descargada! Lista para entregar a la profesora Marina Anet.');
+      } catch (err) {
+        showToast('No se pudo iniciar la descarga automática. Inténtalo de nuevo.');
+      }
+    }
+
+    // Inicialización al cargar la ventana
+    window.addEventListener('DOMContentLoaded', () => {
+      renderApp();
+    });
+  </script>
+
+</body></html>
